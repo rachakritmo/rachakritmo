@@ -1,16 +1,39 @@
-## Hi there 👋
+# Rachakrit Monyanon
 
-<!--
-**rachakritmo/rachakritmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Building **TCK — Control Layer for AI Work**
 
-Here are some ideas to get you started:
+An open framework for managing human + AI teams using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- structured tickets  
+- workflow states  
+- QA checkpoints  
+- audit logs  
+- Obsidian-native dashboards  
+
+---
+
+## 🔧 Current Project
+
+### TCK Framework
+
+Control layer for AI work using Obsidian + MCP.
+
+🔗 https://github.com/rachakritmo/tck-framework
+
+---
+
+## 🧠 Focus Areas
+
+- AI Ops  
+- AI Governance  
+- Workflow Automation  
+- Knowledge Systems (Obsidian)  
+- Human + AI Collaboration  
+
+---
+
+## 🌏 Location
+
+Bangkok, Thailand
+
+---
